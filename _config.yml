@@ -1,22 +1,15 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your entire site, values
-# which you are expected to set up once and rarely need to edit after that.
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve`. If you change this file, please restart the server process.
-
-
 # Site Settings
 locale                   : "en-US"
-title                    : Your Name
+title                    : Keisuke Kwong
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
-name                     : Your Name
-description              : Your Name - Projects and CV 
-baseurl                  : "" # Set this to your repo name 
+name                     : Keisuke Kwong
+description              : Keisuke Kwong - Projects and CV 
+url                      : "https://cornell-mae-ug.github.io"
+baseurl                  : "/sp26-portfolio-kk227325"
 
 # Theme and Style
-theme: jekyll-theme-minimal
+theme: jekyll-theme-cayman
 color_scheme: light # light/default, dark, or aqua
 
 sass:
@@ -36,6 +29,7 @@ collections:
 markdown: kramdown
 kramdown:
   input: GFM
+  extensions: [smartypants, stray_backslashes, tables]
 
 # Plugins (previously gems:)
 plugins:
