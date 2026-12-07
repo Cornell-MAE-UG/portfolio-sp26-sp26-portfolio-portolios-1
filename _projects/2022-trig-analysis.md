@@ -2,7 +2,7 @@
 layout: project
 title: Fluid-Mechanical Dissection
 description: Fluid mechanics analysis of a wind-powered Strandbeest
-image: /assets/images/Strandbeest
+image: /assets/images/Strandbeest.webp
 ---
 
 
