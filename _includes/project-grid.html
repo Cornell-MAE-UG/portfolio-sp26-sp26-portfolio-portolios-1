@@ -1,0 +1,15 @@
+<div class="project-grid">
+  {% assign sorted_projects = site.projects | sort: 'order' %}
+  {% for project in sorted_projects %}
+  <a class="project-card" href="{{ project.url | relative_url }}">
+    <div class="card-image image-{{ project.image_fit | default: 'cover' }} {{ project.image_theme }}">
+      <img src="{{ project.image | relative_url }}" alt="{{ project.imagealt | default: project.title | escape }}" loading="lazy">
+    </div>
+    <div class="card-copy">
+      {% if page.url == '/projects/' %}<h2>{{ project.title | escape }}</h2>{% else %}<h3>{{ project.title | escape }}</h3>{% endif %}
+      <p class="card-description">{{ project.description | escape }}</p>
+      <p class="eyebrow">{{ project.category | escape }}</p>
+    </div>
+  </a>
+  {% endfor %}
+</div>

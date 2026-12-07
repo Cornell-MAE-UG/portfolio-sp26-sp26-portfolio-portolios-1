@@ -1,11 +1,12 @@
 ---
 layout: default
-title: Ilana Yousuf - Curriculum Vitae
+title: Curriculum Vitae
 permalink: /cv/
 ---
-## Curriculum Vitae
+<div class="cv-page" markdown="1">
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
+# Curriculum Vitae
+
 
 
 **Email:** [iy66@cornell.edu](mailto:iy66@cornell.edu) | | | **Phone:** +980 228 6631
@@ -72,3 +73,5 @@ Aspiring engineering student eager to apply my knowledge in real-world applicati
 Available upon request.
 
 ---
+
+</div>
