@@ -4,4 +4,4 @@ title: Automobile_AC_System
 permalink: /projects/Automobile_AC_System/
 ---
 
- ![Nutcracker]({{ '/assets/Automobile Air-Conditioning System.png' | relative_url }})
+![Nutcracker]({{ '/assets/images/Automobile Air-Conditioning System.png' | relative_url }})
