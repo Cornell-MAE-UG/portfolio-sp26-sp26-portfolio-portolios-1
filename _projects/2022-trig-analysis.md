@@ -7,19 +7,22 @@ image: /assets/images/function-graph.png
 ---
 
 
-As part of a class project we are assembling a mini "Strand Beast"...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+As part of a class project my group assembled a mini "Strandbeest." I worked with Gurjot Gill, Christopher Gargan, Madison Cheek, and Sean Djojonegoro. I helped write the script for the video, as well as introduce the Strandbeest and the concepts we elaborated on in our analysis video. Chris discussed assumptions we made to analyze the system and introduced streamlines in the context of our dissection. Madison talked further about streamlines and Bernoulli's equation, explaining how they cause the turbine blades to rotate. Gurjot talked about how we can model the turbine as an actuator disk and edited our final videos togehter. Sean discussed the mechanical aspects of the Strandbeest's motion and concluded the analysis video.
 
+## Video 1
 
-Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+<iframe style="width:100%; aspect-ratio:16/9; border:0;"
+  src="https://www.youtube.com/embed/pDU-09LhZyo"
+  title="Strandbeest Teardown Video"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen></iframe>
 
+## Video 2
 
-This is how I solved the problem:
-
-```python
-    some code = 10;
-    plot();
-```
-
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
-
-
+<iframe style="width:100%; aspect-ratio:16/9; border:0;"
+  src="https://www.youtube.com/embed/tWbocmrmrn4"
+  title="Strandbeest Fluid Mechanical Dissection"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen></iframe>
