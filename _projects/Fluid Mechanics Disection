@@ -1,17 +1,23 @@
 ---
 layout: project
-title: MAE 2030 - Fluids
+title: MAE 3230 - Fluids
 description: Class Project
 technologies: N/A
 ---
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-<p>
-Dissection: https://www.youtube.com/watch?v=pDU-09LhZyo&feature=youtu.be
-<p>
-<p>
-Fluid Mechanics: https://www.youtube.com/watch?v=tWbocmrmrn4
-<p>
+<iframe style=“width:100%; aspect-ratio:16/9; border:0;”
+src=“https://www.youtube.com/embed/pDU-09LhZyo”
+title=“Strandbeest Teardown Video”
+referrerpolicy=“strict-origin-when-cross-origin”
+allow=“accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture”
+allowfullscreen></iframe>
+Strandbeest Fluid Mechanical Dissection<iframe style=“width:100%; aspect-ratio:16/9; border:0;”
+src=“https://www.youtube.com/embed/tWbocmrmrn4”
+title=“Strandbeest Fluid Mechanical Dissection”
+referrerpolicy=“strict-origin-when-cross-origin”
+allow=“accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture”
+allowfullscreen></iframe>
 <p>
 In this fluid mechanics dissection, my group assembled a Strandbeest and then analyzed its fluid 
 dynamic properties. In the above videos, I help assemble the Strandbeests legs and 
