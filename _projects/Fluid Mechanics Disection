@@ -5,23 +5,27 @@ description: Class Project
 technologies: N/A
 ---
 
-<iframe style=“width:100%; aspect-ratio:16/9; border:0;”
-src=“https://www.youtube.com/embed/pDU-09LhZyo”
-title=“Strandbeest Teardown Video”
-referrerpolicy=“strict-origin-when-cross-origin”
-allow=“accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture”
-allowfullscreen></iframe>
-Strandbeest Fluid Mechanical Dissection<iframe style=“width:100%; aspect-ratio:16/9; border:0;”
-src=“https://www.youtube.com/embed/tWbocmrmrn4”
-title=“Strandbeest Fluid Mechanical Dissection”
-referrerpolicy=“strict-origin-when-cross-origin”
-allow=“accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture”
-allowfullscreen></iframe>
+<iframe style="width:100%; aspect-ratio:16/9; border:0;"
+  src="https://www.youtube.com/embed/pDU-09LhZyo"
+  title="Strandbeest Teardown Video"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen></iframe>
+
+<p>Strandbeest Fluid Mechanical Dissection</p>
+
+<iframe style="width:100%; aspect-ratio:16/9; border:0;"
+  src="https://www.youtube.com/embed/tWbocmrmrn4"
+  title="Strandbeest Fluid Mechanical Dissection"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen></iframe>
+
 <p>
-In this fluid mechanics dissection, my group assembled a Strandbeest and then analyzed its fluid 
-dynamic properties. In the above videos, I help assemble the Strandbeests legs and 
-speak about the assumptions that we make during analysis. I worked with Gurjot, Sean, Madison, and Sarah. Gurjot helped edit the videos and described the 
+In this fluid mechanics dissection, my group assembled a Strandbeest and then analyzed its fluid
+dynamic properties. In the above videos, I help assemble the Strandbeest's legs and
+speak about the assumptions that we make during analysis. I worked with Gurjot, Sean, Madison, and Sarah. Gurjot helped edit the videos and described the
 actuator disk model, Sean spoke about the mechanical parts like the crankshaft
-and gears, Madison helped describe the Strandbeest using Bernoullis equations, 
-and Sarah explaned the history of the Strandbeest. 
-<p>
+and gears, Madison helped describe the Strandbeest using Bernoulli's equations,
+and Sarah explained the history of the Strandbeest.
+</p>
