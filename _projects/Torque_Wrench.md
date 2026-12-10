@@ -7,7 +7,7 @@ technologies: N/A
 
 # Torque Wrench Design and Analysis
 
-![Torque wrench CAD model](../../assets/images/torque-wrench-cad.png)
+![Torque wrench CAD model]({{'/assets/images/My_design_CAD.png'| relative_url }})
 
 *Cornell University · MAE 3270 · Spring 2026*
 
