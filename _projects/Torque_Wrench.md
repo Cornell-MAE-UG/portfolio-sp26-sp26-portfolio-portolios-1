@@ -85,7 +85,7 @@ The baseline design was also analyzed using ANSYS Mechanical.
 
 A lateral force of 37.50 lbf was applied at the end of the handle, with a fixed boundary condition applied to the upper 0.40 inches of the square drive.
 
-![Baseline ANSYS boundary conditions]({{'assets/images/baseline_boundary.png'| relative_url }})
+![Baseline ANSYS boundary conditions]({{'assets/images/Baseline_boundary.png'| relative_url }})
 
 *Figure 1. Baseline FEM model showing the fixed support and applied lateral force.*
 
@@ -96,11 +96,11 @@ The finite element analysis produced the following results:
 | Maximum normal stress | 71.109 ksi |
 | Maximum total deformation | 0.4651 in |
 
-![Baseline ANSYS deformation]({{'assets/images/baseline_deflection.png'| relative_url }})
+![Baseline ANSYS deformation]({{'assets/images/Baseline_deflection.png'| relative_url }})
 
 *Figure 2. Total deformation of the baseline torque wrench.*
 
-![Baseline ANSYS normal stress]({{'assets/images/baseline_stress.png'| relative_url }})
+![Baseline ANSYS normal stress]({{'assets/images/Baseline_stress.png'| relative_url }})
 
 *Figure 3. Normal stress distribution in the baseline torque wrench.*
 
