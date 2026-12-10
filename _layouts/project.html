@@ -1,15 +1,21 @@
 ---
 layout: default
 ---
-
-<h1>{{ page.title }}</h1>
-
-<p><img src="{{ page.image | relative_url }}" alt="{{ page.imagealt }}" class="project-image" /></p>
-
-{{ content }}
-
-<p><strong>Technologies Used</strong>: {{ page.technologies | join: ", " }}</p>
-
-<a href={{ "/projects/" | relative_url }} class="back-arrow">
-    <i class="bi bi-arrow-left-circle-fill"></i> Back to Projects
-</a>
+<article class="project-page">
+  <div class="project-heading">
+    <p class="eyebrow">{{ page.category | escape }}</p>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="lede">{{ page.description | escape }}</p>
+  </div>
+  <div class="project-cover image-{{ page.image_fit | default: 'cover' }} {{ page.image_theme }}">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.imagealt | default: page.title | escape }}">
+  </div>
+  <div class="project-content">
+    {{ content }}
+    {% assign technologies = page.technologies | join: ', ' %}
+    {% if technologies != '' and technologies != 'None' and technologies != 'TBD' %}
+    <p class="project-tools"><strong>Technologies Used:</strong> {{ technologies | escape }}</p>
+    {% endif %}
+    <a class="back-link" href="{{ '/projects/' | relative_url }}">&larr; Back to Projects</a>
+  </div>
+</article>
