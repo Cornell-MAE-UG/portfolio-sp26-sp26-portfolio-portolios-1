@@ -134,7 +134,7 @@ For my final design, I selected a longer and thicker rectangular handle to achie
 
 The final design uses a 25-inch lever arm and an aluminum 7075-T6 handle with a width of 0.600 inches and a thickness of 0.650 inches.
 
-![Final torque wrench CAD model](../../assets/images/torque-wrench-final-cad.png)
+![Final torque wrench CAD model](../../assets/images/My_design_CAD.png)
 
 *Figure 4. Final torque wrench CAD model.*
 
