@@ -183,82 +183,82 @@ The final design was evaluated using the same cantilever beam equations as the b
 
 **Applied Force**
 
-\[
+$$
 F = \frac{T}{L}
 = \frac{600}{25}
 = 24.00 \text{ lbf}
-\]
+$$
 
 **Area Moment of Inertia**
 
-\[
+$$
 I = \frac{bh^3}{12}
 = \frac{0.650(0.600)^3}{12}
 = 0.0117 \text{ in}^4
-\]
+$$
 
 **Maximum Normal Stress**
 
-\[
+$$
 \sigma_{\max} = \frac{Mc}{I}
 = \frac{600(0.600/2)}{0.0117}
 = 15.38 \text{ ksi}
-\]
+$$
 
 **Load-Point Deflection**
 
-\[
+$$
 \delta = \frac{FL^3}{3EI}
-\]
+$$
 
-\[
+$$
 \delta =
 \frac{24(25)^3}
 {3(10.5\times10^6)(0.0117)}
 = 1.018 \text{ in}
-\]
+$$
 
 **Crack-Growth Safety Factor**
 
 The stress intensity factor was calculated assuming an initial crack depth of 0.040 inches and a geometric correction factor of 1.12.
 
-\[
+$$
 K_I = 1.12\sigma_{\max}\sqrt{\pi a}
-\]
+$$
 
-\[
+$$
 K_I = 1.12(15,384.6)\sqrt{\pi(0.040)}
-\]
+$$
 
-\[
+$$
 K_I \approx 6.11 \text{ ksi}\sqrt{\text{in}}
-\]
+$$
 
 The crack-growth safety factor is:
 
-\[
+$$
 n_{\text{crack}} = \frac{K_{IC}}{K_I}
 = \frac{24.2}{6.11}
 = 3.96
-\]
+$$
 
 **Static Strength Safety Factor**
 
-\[
+$$
 n_{\text{strength}} =
 \frac{72.3}{15.38}
 = 4.70
-\]
+$$
 
 **Fatigue Safety Factor**
 
 For fully reversed loading, the mean stress is zero and the alternating stress is equal to the maximum bending stress.
 
-\[
+$$
 n_{\text{fatigue}} =
 \frac{24.4}{15.38}
 = 1.59
-\]
+$$
 
 The final hand calculation results are summarized below.
 
@@ -279,11 +279,11 @@ The upper 0.40 inches of the square drive were constrained, and a lateral force 
 
 The applied force was calculated from the rated torque and the 25-inch lever arm:
 
-\[
+$$
 F = \frac{T}{L}
 = \frac{600}{25}
 = 24.00 \text{ lbf}
-\]
+$$
 
 This force produces the required rated torque of 600 in-lbf.
 
@@ -361,13 +361,13 @@ The weight and material cost were estimated using the rectangular handle dimensi
 
 The material cost was calculated using:
 
-\[
+$$
 \text{Cost} = \text{Weight}\times\text{Price per pound}
-\]
+$$
 
-\[
+$$
 \text{Cost} = 0.975(2.57) = \$2.51
-\]
+$$
 
 The final aluminum design is considerably lighter and less expensive in raw material cost than the baseline steel design.
 
