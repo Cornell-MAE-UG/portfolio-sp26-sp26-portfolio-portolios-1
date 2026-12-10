@@ -43,32 +43,32 @@ The hand calculations were performed using elementary beam theory.
 
 The applied force required to produce the rated torque is:
 
-\[
+$$
 F = \frac{T}{L} = \frac{600}{16} = 37.50 \text{ lbf}
-\]
+$$
 
 **Area Moment of Inertia**
 
-\[
+$$
 I = \frac{bh^3}{12}
 = \frac{0.500(0.450)^3}{12}
 = 0.003797 \text{ in}^4
-\]
+$$
 
 **Maximum Normal Stress**
 
-\[
+$$
 \sigma_{\max} = \frac{Mc}{I}
 = \frac{600(0.450/2)}{0.003797}
 = 35.56 \text{ ksi}
-\]
+$$
 
 **Load-Point Deflection**
 
-\[
+$$
 \delta = \frac{FL^3}{3EI}
 = 0.421 \text{ in}
-\]
+$$
 
 The baseline design did not meet the minimum 1.00-inch deflection requirement. It also failed the crack-growth safety requirement.
 
@@ -533,4 +533,3 @@ fprintf('Machinability rating, %s\n', machinability);
 
 ---
 
-[Back to Projects](../)
