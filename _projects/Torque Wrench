@@ -4,10 +4,167 @@ title: MAE 3270 - Materials
 description: Class Project
 technologies: N/A
 ---
-<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+---
+title: Torque Wrench Design and Analysis
+meta-viewport: width=device-width, initial-scale=1.0
+---
 
-<h2>Torque Wrench Design</h2>
+# Torque Wrench Design and Analysis
 
-<p> 
-I designed a torque wrench rated for a torque of 600 in-lbf.  
-</p> 
+![Torque wrench render](../../assets/images/[TODO-hero-image].jpg)
+
+*Cornell University · MAE 3270 · Fall 2026*
+
+Chris Gargan · [TODO: "Worked independently" OR "Worked with NAME"]
+
+I designed a non-ratcheting, horizontally indicating torque wrench with a 3/8-inch square drive and a rated torque of 600 in-lbf. The design goal was to maximize the handle deflection at the rated torque while meeting a minimum load-point deflection of 1.00 inch. The required safety factors were 2.0 for static failure, 2.0 for crack growth from a 0.040-inch crack, and 1.5 for fatigue at 100,000 fully reversed cycles (T = ±600 in-lbf). [TODO: add one sentence summarizing your final design and material, e.g. "My final design uses ___ with a ___ in lever arm and achieves ___ in of deflection."]
+
+## The Baseline Design
+
+### Results
+
+#### Hand Calculation
+
+The baseline used M42 steel with a Young's modulus of 32.0 million psi. The handle was modeled as a rectangular cantilever with a 16.0-inch lever arm, a width of 0.450 inches in the direction of bending, and a thickness of 0.500 inches.
+
+- Applied force: **F = T / L = 600 / 16 = 37.50 lbf**
+- Area moment of inertia: **I = bh³ / 12 = 0.500(0.450)³ / 12 = 0.003797 in⁴**
+- Maximum normal stress: **σₘₐₓ = Tc / I = 600(0.450 / 2) / I = 35.56 ksi**
+- Load-point deflection: **δ = FL³ / (3EI) = 0.4214 in**
+
+The baseline did not meet the 1.00-inch deflection requirement. It also failed the crack-growth requirement, with a safety factor of about 1.06 against the required 2.0.
+
+#### FEM Calculation
+
+The baseline model used a 37.50 lbf lateral force at the end of the handle and a clamped boundary condition on the upper 0.40 inches of the square drive.
+
+| FEM result | Value |
+| --- | --- |
+| Maximum normal stress anywhere in the model | [TODO] ksi at [TODO: location] |
+| Load-point displacement | [TODO] in |
+
+<!-- Optional: add a screenshot of your baseline FEM stress contour here -->
+![Baseline FEM result](../../assets/images/[TODO-baseline-fem].png)
+
+### Questions
+
+#### How do the FEM and hand-calculated maximum normal stresses compare? If they differ significantly, why?
+
+[TODO: State both values and the percent difference. Then explain the reason. Hint: think about what the hand model assumes (uniform beam, nominal bending stress at the root) versus what the FEM captures near the drive-to-handle transition.]
+
+#### How do the FEM and hand-calculated displacements compare? If they differ, why?
+
+[TODO: State both values and the percent difference. Then explain the reason. Hint: think about the idealized fixed support in the hand model versus the clamp location and drive geometry in the FEM.]
+
+## My Design
+
+### Results
+
+#### Dimensioned CAD Model
+
+[TODO: One or two sentences describing your geometry and why you chose it, e.g. whether it is rectangular or tapered, and how you changed L, b, and h relative to the baseline.]
+
+| CAD feature | Dimension |
+| --- | --- |
+| Drive centerline to load point (L) | [TODO] in |
+| Handle width (h) | [TODO] in |
+| Handle thickness (b) | [TODO] in |
+| Square drive | 0.375 × 0.375 in |
+| Drive protrusion | 0.500 in |
+| Clamped portion of the drive | Upper 0.400 in |
+| [TODO: fillet radius or other features] | [TODO] |
+
+![CAD model with key dimensions, top view](../../assets/images/[TODO-cad-top].png)
+
+![CAD model with key dimensions, side view](../../assets/images/[TODO-cad-side].png)
+
+**Figure 1.** [TODO: caption describing what the views show]
+
+#### Material and Mechanical Properties
+
+I selected [TODO: material name and condition/temper] from the Ansys Granta EduPack database. [TODO: Explain why you chose it, referencing strength, toughness, cost, machinability, recyclability, and corrosion resistance.]
+
+| Property | Value used |
+| --- | --- |
+| Young's modulus | [TODO] psi |
+| Poisson's ratio | [TODO] |
+| Yield or tensile strength | [TODO] ksi |
+| Fracture toughness (K_IC) | [TODO] ksi√in |
+| Fatigue strength at 10⁵ cycles, R = −1 | [TODO] ksi |
+| Density | [TODO] lb/in³ |
+
+[TODO: Note which values you took from Granta ranges (midpoint, lower bound, etc.) and why.]
+
+| Hand design check | Result | Requirement |
+| --- | --- | --- |
+| Load-point deflection | [TODO] in | ≥ 1.00 in |
+| Static safety factor | [TODO] | ≥ 2.00 |
+| Crack-growth safety factor | [TODO] | ≥ 2.00 |
+| Fatigue safety factor | [TODO] | ≥ 1.50 |
+
+#### FEM Load and Boundary Conditions
+
+[TODO: Describe the setup. Suggested content: the upper 0.40 in of the square drive was fixed; a lateral force of F = T / L = 600 / [L] = [TODO] lbf was applied at the load point, producing the rated torque of 600 in-lbf.]
+
+![ANSYS model showing the clamped region and applied load](../../assets/images/[TODO-fem-setup].png)
+
+**Figure 2.** [TODO: caption labeling the clamped region (A) and load (B).]
+
+#### FEM Normal Stress Contour
+
+![ANSYS normal stress contour](../../assets/images/[TODO-fem-contour].png)
+
+**Figure 3.** [TODO: caption stating which stress component is plotted, the load case, and where the maximum occurs.]
+
+#### FEM Results Summary
+
+| Quantity | FEM result |
+| --- | --- |
+| Maximum normal stress, anywhere in the model | [TODO] ksi at [TODO: location] |
+| Load-point deflection | [TODO] in |
+| Torque wrench sensitivity | [TODO] in/(in-lbf) |
+| [OPTIONAL: Maximum von Mises stress] | [TODO] ksi |
+
+[TODO: Short paragraph stating whether the FEM results meet the 1.00 in requirement, how the peak stress compares to the material strength, and how the FEM compares to your hand calculation.]
+
+#### Weight, Cost, and Material Tradeoffs
+
+| Quantity | Result |
+| --- | --- |
+| Volume (from CAD) | [TODO] in³ |
+| Weight | [TODO] lb |
+| Material price | [TODO] USD/lb |
+| Material cost | [TODO] USD |
+| Recyclability | [TODO] |
+| Machinability | [TODO] |
+| Fresh water corrosion resistance | [TODO] |
+
+[TODO: Short paragraph summarizing the tradeoffs among cost, weight, machinability, recyclability, and corrosion resistance for your chosen material.]
+
+### Reflection
+
+#### What other environmental, economic, safety, or aesthetic factors would I consider before manufacturing and selling the wrench?
+
+[TODO: a few lines]
+
+#### What additional information, knowledge, and skills would I need?
+
+[TODO: a few lines]
+
+#### How would I acquire that knowledge beyond Google and AI?
+
+[TODO: a few lines]
+
+#### Why is lifelong learning essential, and how would I approach it?
+
+[TODO: a few lines]
+
+## Appendix: Hand Calculation Code
+
+```matlab
+% TODO: paste your MATLAB or Python script here
+```
+
+**Technologies Used**: [TODO: e.g. Autodesk Fusion, ANSYS Mechanical, Granta EduPack, MATLAB]
+
+[Back to Projects](../)
