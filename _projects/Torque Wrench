@@ -1,0 +1,13 @@
+---
+layout: project
+title: MAE 3230 - Fluids
+description: Class Project
+technologies: N/A
+---
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<h2>Torque Wrench Design</h2>
+
+<p>
+I designed a torque wrench rated for a torque of 600 in-lbf. 
+</p> 
