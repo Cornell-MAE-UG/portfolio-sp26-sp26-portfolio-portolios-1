@@ -1,9 +1,8 @@
-
 ---
 layout: project
-title: Torque Wrench Design and Analysis
-description: Mechanical design, material selection, analytical calculations, and finite element analysis of a 600 in-lbf torque wrench.
-technologies: Autodesk Fusion, ANSYS Mechanical, ANSYS Granta EduPack, MATLAB
+title: MAE 3270 - Materials
+description: Class Project
+technologies: N/A
 ---
 
 # Torque Wrench Design and Analysis
