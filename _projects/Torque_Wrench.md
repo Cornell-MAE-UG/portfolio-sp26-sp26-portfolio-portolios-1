@@ -85,7 +85,7 @@ The baseline design was also analyzed using ANSYS Mechanical.
 
 A lateral force of 37.50 lbf was applied at the end of the handle, with a fixed boundary condition applied to the upper 0.40 inches of the square drive.
 
-![Baseline ANSYS boundary conditions](../../assets/images/baseline-fem-setup.png)
+![Baseline ANSYS boundary conditions](../../assets/images/baseline_boundary.png)
 
 *Figure 1. Baseline FEM model showing the fixed support and applied lateral force.*
 
@@ -96,11 +96,11 @@ The finite element analysis produced the following results:
 | Maximum normal stress | 71.109 ksi |
 | Maximum total deformation | 0.4651 in |
 
-![Baseline ANSYS deformation](../../assets/images/baseline-fem-deformation.png)
+![Baseline ANSYS deformation](../../assets/images/baseline_deflection.png)
 
 *Figure 2. Total deformation of the baseline torque wrench.*
 
-![Baseline ANSYS normal stress](../../assets/images/baseline-fem-stress.png)
+![Baseline ANSYS normal stress](../../assets/images/baseline_stress.png)
 
 *Figure 3. Normal stress distribution in the baseline torque wrench.*
 
@@ -287,7 +287,7 @@ $$
 
 This force produces the required rated torque of 600 in-lbf.
 
-![Final ANSYS boundary conditions](../../assets/images/final-fem-setup.png)
+![Final ANSYS boundary conditions](../../assets/images/My_design_boundary.png)
 
 *Figure 5. Final FEM boundary conditions showing the fixed support at A and applied force at B.*
 
@@ -299,7 +299,7 @@ Two primary results were examined: total deformation and normal stress.
 
 #### Total Deformation
 
-![Final ANSYS total deformation](../../assets/images/final-fem-deformation.png)
+![Final ANSYS total deformation](../../assets/images/My_design_deflection.png)
 
 *Figure 6. Total deformation contour of the final torque wrench.*
 
@@ -313,7 +313,7 @@ The difference is likely attributable to the geometric details and boundary cond
 
 #### Normal Stress Distribution
 
-![Final ANSYS normal stress contour](../../assets/images/final-fem-stress.png)
+![Final ANSYS normal stress contour](../../assets/images/My_design_stress.png)
 
 *Figure 7. Normal stress distribution in the final torque wrench.*
 
