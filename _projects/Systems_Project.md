@@ -159,7 +159,7 @@ u_d
 \end{bmatrix}
 $$
 
-This gives us the system matrices $A$ and $B$.
+This gives us the system matrices A and B.
 
 An important distinction is that the individual state equations are linear, but the gyroscopic output depends on the product of two states. This introduces the nonlinear behavior that we want to investigate.
 
