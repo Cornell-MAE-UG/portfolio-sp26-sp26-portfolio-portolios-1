@@ -1,0 +1,38 @@
+---
+layout: project
+title: MAE 3230 - Fluids
+description: Class Project
+technologies: N/A
+---
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<h2>Strandbeest Fluid Mechanical Dissection</h2>
+
+<p>
+In this fluid mechanics dissection, my group assembled a Strandbeest and then analyzed
+its fluid dynamic properties. In the videos below, I help assemble the Strandbeest's
+legs and speak about the assumptions we make during analysis. These assumptions help create 
+a bassis for our analysis, and are important tools when studying fluid mechanics.
+</p> 
+
+<h3>Videos</h3>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=pDU-09LhZyo">Strandbeest Teardown Video</a></li>
+
+<li><a href="https://www.youtube.com/watch?v=tWbocmrmrn4">Strandbeest Fluid Mechanical Dissection</a></li>
+</ul>
+
+<h3>Team</h3>
+<p>I worked with Gurjot, Sean, Madison, and Sarah:</p>
+<ul>
+
+<li><strong>Gurjot</strong> edited the videos and described the actuator disk model.</li>
+
+<li><strong>Sean</strong> covered the mechanical parts, like the crankshaft and gears.</li>
+
+<li><strong>Madison</strong> described the Strandbeest using Bernoulli's equations.</li>
+
+<li><strong>Sarah</strong> explained the history of the Strandbeest.</li>
+
+</ul>
+   
