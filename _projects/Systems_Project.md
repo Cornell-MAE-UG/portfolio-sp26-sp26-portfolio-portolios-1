@@ -231,7 +231,7 @@ The robot parameters used in the model are:
 | Turning motor gain (K_d) | 21.86 |
 | Turning time constant (τ_d) | 0.1 s |
 
-The motor characteristics were determined using spin-up data collected from our robot's Jormungandr system.
+The motor characteristics were determined using spin-up data collected from our robot Jormungandr's system.
 
 These parameters allow us to move beyond a purely theoretical model and investigate how the actual robot geometry and motor performance influence its gyroscopic response.
 
@@ -270,7 +270,7 @@ $$
 \Delta y=C\Delta x+D\Delta u
 $$
 
-The $C$ matrix is obtained by taking the partial derivatives of each output with respect to the state variables.
+The C matrix is obtained by taking the partial derivatives of each output with respect to the state variables.
 
 For our system:
 
@@ -283,7 +283,7 @@ C=
 \end{bmatrix}
 $$
 
-Since the output equations do not directly depend on the motor inputs, the $D$ matrix is zero:
+Since the output equations do not directly depend on the motor inputs, the D matrix is zero:
 
 $$
 D=
