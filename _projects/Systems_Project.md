@@ -15,7 +15,7 @@ The objective of this project was to develop a mathematical model describing the
 
 The model uses three states:
 
-- **Heading angle ($\theta$):** Angular position of the robot.
+- **Heading angle (\(\theta\)):** Angular position of the robot.
 - **Weapon spin rate ($\omega_1$):** Angular velocity of the rotating weapon.
 - **Turning rate ($\omega_2$):** Angular velocity of the robot chassis.
 
