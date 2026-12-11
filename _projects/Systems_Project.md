@@ -50,7 +50,7 @@ $$
 We model the motor torque and load torque as:
 
 $$
-\tau_{motor}=K_w u_w
+\tau_{motor}=K u_w
 $$
 
 $$
@@ -62,7 +62,7 @@ Substituting these expressions:
 $$
 I_w\dot{\omega}_1
 =
-K_wu_w-B_w\omega_1
+Ku_w-B_w\omega_1
 $$
 
 Rearranging into a first-order system:
