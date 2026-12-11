@@ -15,9 +15,9 @@ The objective of this project was to develop a mathematical model describing the
 
 The model uses three states:
 
-- **Heading angle (\(\theta\)):** Angular position of the robot.
-- **Weapon spin rate ($\omega_1$):** Angular velocity of the rotating weapon.
-- **Turning rate ($\omega_2$):** Angular velocity of the robot chassis.
+- **Heading angle (θ):** Angular position of the robot.
+- **Weapon spin rate (ω₁):** Angular velocity of the rotating weapon.
+- **Turning rate (ω₂):** Angular velocity of the robot chassis.
 
 By combining the rotational dynamics of the weapon and chassis, we can predict the gyroscopic moment generated during operation.
 
@@ -33,9 +33,9 @@ $$
 
 where:
 
-- $I$ is the moment of inertia.
-- $\alpha$ is angular acceleration.
-- $\tau$ is the applied torque.
+- I is the moment of inertia.
+- α is angular acceleration.
+- τ is the applied torque.
 
 ### Weapon Dynamics
 
@@ -73,7 +73,7 @@ $$
 \frac{K_wu_w-\omega_1}{\tau_w}
 $$
 
-where $K_w$ represents the weapon motor gain and $\tau_w$ represents its time constant.
+where K_w represents the weapon motor gain and τ_w represents its time constant.
 
 ### Chassis Turning Dynamics
 
@@ -85,7 +85,7 @@ $$
 \frac{K_du_d-\omega_2}{\tau_d}
 $$
 
-Here, $K_d$ is the turning motor gain and $\tau_d$ is the corresponding time constant.
+Here, K_d is the turning motor gain and τ_d is the corresponding time constant.
 
 Finally, the relationship between heading angle and turning rate is:
 
@@ -175,9 +175,9 @@ $$
 
 where:
 
-- $I_w$ is the weapon moment of inertia.
-- $\omega_1$ is the weapon spin rate.
-- $\omega_2$ is the chassis turning rate.
+- I_w is the weapon moment of inertia.
+- ω₁ is the weapon spin rate.
+- ω₂ is the chassis turning rate.
 
 This equation demonstrates why both weapon speed and chassis turning rate are important. Increasing either one increases the resulting gyroscopic moment.
 
@@ -222,14 +222,14 @@ The robot parameters used in the model are:
 
 | Parameter | Value |
 |---|---:|
-| Robot weight ($W$) | 12 lb |
-| Robot length ($L$) | 12 in |
+| Robot weight (W) | 12 lb |
+| Robot length (L) | 12 in |
 | Wheel diameter | 2.9 in |
-| Weapon moment of inertia ($I_w$) | 0.00238 kg·m² |
-| Weapon motor gain ($K_w$) | 1500 |
-| Weapon time constant ($\tau_w$) | 0.62 s |
-| Turning motor gain ($K_d$) | 21.86 |
-| Turning time constant ($\tau_d$) | 0.1 s |
+| Weapon moment of inertia (I_w) | 0.00238 kg·m² |
+| Weapon motor gain (K_w) | 1500 |
+| Weapon time constant (τ_w) | 0.62 s |
+| Turning motor gain (K_d) | 21.86 |
+| Turning time constant (τ_d) | 0.1 s |
 
 The motor characteristics were determined using spin-up data collected from our robot's Jormungandr system.
 
@@ -305,7 +305,7 @@ $$
 }
 $$
 
-The state matrices $A$ and $B$ remain unchanged because the state dynamics were already linear. Only the output equations require linearization.
+The state matrices A and B remain unchanged because the state dynamics were already linear. Only the output equations require linearization.
 
 This approximation allows us to investigate the robot's behavior near a particular operating condition without having to work directly with the nonlinear output equations.
 
