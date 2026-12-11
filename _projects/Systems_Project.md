@@ -1,4 +1,3 @@
-
 ---
 layout: project
 title: MAE 3260 - Systems
