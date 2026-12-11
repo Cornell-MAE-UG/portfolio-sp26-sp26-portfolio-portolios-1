@@ -1,9 +1,9 @@
 
 ---
 layout: project
-title: "Gyroscopic Effects and State-Space Modeling"
-description: "Developing a nonlinear state-space model to analyze gyroscopic effects and tipping behavior in a combat robot."
-technologies: [MATLAB, State-Space Modeling, Control Systems, Dynamics]
+title: MAE 3260 - Systems
+description: Class Project
+technologies: N/A
 ---
 
 # Gyroscopic Effects and State-Space Modeling
